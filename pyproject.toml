@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "local-evidence-vault"
+version = "0.1.0"
+description = "Local, vector-free documentary evidence vault: read-only sources, per-hit SHA-256 re-verification, exact structural locators, negative-coverage footer, claim-graph and multi-model cross-examination. Python standard library only."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Sergei Bondarev"}]
+keywords = ["evidence", "provenance", "PROV-DM", "TextQuoteSelector", "MCP", "SHA-256", "research"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Operating System :: OS Independent",
+    "Intended Audience :: Science/Research",
+    "Topic :: Text Processing :: Indexing",
+]
+dependencies = []
+
+[project.urls]
+"Author ORCID" = "https://orcid.org/0009-0001-6912-7216"
+
+[project.scripts]
+evidence-vault = "evidence_vault.cli:main"
+
+[tool.setuptools]
+packages = ["evidence_vault"]
